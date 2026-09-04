@@ -553,14 +553,14 @@ export default function App() {
 
                         <div className="hero-couple-new-stacked">
                             <h1 className="bride-name-stacked">Srishti</h1>
-                            <p className="parentage-text-stacked">D/o Mr. Rupam Sur <br />
-& Mrs. Sudeshna Sur</p>
+                            <p className="parentage-text-stacked">D/o Mrs. Sudeshna Sur<br />& Mr. Rupam Sur</p>
                             
                             <div className="weds-divider-stacked">
                                 <span className="weds-cursive-stacked">weds</span>
                             </div>
                             
                             <h1 className="groom-name-stacked">Manjit</h1>
+                            <p className="parentage-text-stacked">S/o Mrs. Gopali Bhowal<br />& Mr. Manash Bhowal</p>
                         </div>
 
                         {/* Interactive Scratch Card Section (Reveals only the date card!) */}
@@ -631,9 +631,7 @@ export default function App() {
                                     <h3 className="person-name">Srishti</h3>
                                     <span className="person-role">The Gorgeous Bengali Bride</span>
                                     <p className="person-description">
-                                        A spirited Bengali bride with a heart full of love and laughter.
-Beautiful, confident, and endlessly kind, she embraces life's greatest adventure.
-Ready to create a lifetime of memories with her perfect partner.
+                                        A graceful soul with a heart full of warmth, laughter, and love. With her radiant smile and gentle spirit, Shrishti brings joy wherever she goes. She dreams of a life filled with love, togetherness, and countless little moments that become beautiful memories. Today, she begins her most cherished journey, hand in hand with the one who makes her heart happiest.
                                     </p>
                                 </div>
                             </div>
@@ -652,9 +650,7 @@ Ready to create a lifetime of memories with her perfect partner.
                                     <h3 className="person-name">Manjit</h3>
                                     <span className="person-role">The Handsome Bengali Groom</span>
                                     <p className="person-description">
-                                        A charming Bengali groom with a heart full of kindness and ambition.
-Confident, caring, and full of life, he is ready to embark on his greatest adventure yet.
-Together, he looks forward to building a lifetime of happiness and love.
+                                        A kind-hearted soul with a warm smile and a spirit full of love and adventure. He believes in finding happiness in the little things and cherishing the people who make life meaningful. With a heart ready for a lifetime of laughter, companionship, and love, he steps into this beautiful new chapter with his perfect partner by his side.
                                     </p>
                                 </div>
                             </div>
@@ -698,7 +694,7 @@ Together, he looks forward to building a lifetime of happiness and love.
                                         </div>
                                     </div>
                                     <p className="function-description">
-                                        Join us as we celebrate this beloved Bengali tradition, blessing our bride-to-be before her new journey begins. An afternoon of blessings, laughter, and a feast of cherished Bengali flavors awaits.
+                                        Join us as we celebrate this beloved Bengali tradition, blessing our bride-to-be before her new journey begins. An afternoon of blessings, laughter, and a feast of flavors awaits.
                                     </p>
                                 </div>
                             </div>
@@ -729,7 +725,7 @@ Together, he looks forward to building a lifetime of happiness and love.
                                         </div>
                                     </div>
                                     <p className="function-description">
-                                        oin us for a vibrant evening of music, dance, and celebration as family and friends come together to honor the happy couple. Let the melodies flow, the laughter echo, and the memories last a lifetime.
+                                        Join us for a vibrant evening of music, dance, and celebration as family and friends come together to honor the bride. Let the melodies flow, the laughter echo, and the memories last a lifetime.
                                     </p>
                                 </div>
                             </div>
@@ -823,7 +819,7 @@ Together, he looks forward to building a lifetime of happiness and love.
                                 <div className="function-card-details">
                                     <span className="function-badge badge-biye">বিবাহ</span>
                                     <h3 className="function-title function-title-biye">Biye</h3>
-                                    <p className="function-tagline">The Holy Bengali Wedding Ceremony</p>
+                                    <p className="function-tagline">The Holy Wedding Ceremony</p>
                                     <div className="function-info-list">
                                         <div className="info-item">
                                             <span className="info-label">DATE</span>
@@ -895,6 +891,11 @@ Together, he looks forward to building a lifetime of happiness and love.
                         <img src="/assets/footer-couple.jpg" alt="Srishti and Manjit" className="footer-couple-img" />
                     </div>
                     <p className="copyright">Designed with love for Didi Bhai and Jiju.</p>
+                    <p className="contact-info">
+                        For inquiries, please contact: <br />
+                        Rupam Sur: +91 80084 44401 <br />
+                        Sudeshna Sur: +91 80084 44402
+                    </p>
                 </footer>
             </div>
         </>

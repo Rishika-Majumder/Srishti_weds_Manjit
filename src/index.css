@@ -1910,10 +1910,17 @@ canvas#petals-canvas {
 }
 
 .main-footer .copyright {
-    font-size: 0.8rem;
+    font-size: 1rem;
     letter-spacing: 1px;
     color: var(--gold-light);
     opacity: 0.7;
+}
+
+.contact-info {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: var(--ivory);
+    opacity: 0.8;
 }
 
 /* ==========================================================================

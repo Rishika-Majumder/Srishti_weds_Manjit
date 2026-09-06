@@ -567,6 +567,7 @@ canvas#petals-canvas {
     background: radial-gradient(circle at 10% 20%, rgba(254, 252, 243, 1) 0%, rgba(246, 235, 219, 1) 100%);
     position: relative;
     border-bottom: 2px solid rgba(212, 175, 55, 0.2);
+    overflow: hidden;
 }
 
 .hero-corner-decor {
@@ -920,19 +921,20 @@ canvas#petals-canvas {
         font-size: 2.2rem;
     }
     .countdown-grid-stacked {
-        gap: 12px;
+        gap: 8px;
     }
     .countdown-box-stacked {
-        width: 72px;
-        height: 72px;
+        width: 65px;
+        height: 65px;
+        padding: 5px;
         border-radius: 12px;
     }
     .countdown-box-stacked .number-stacked-value {
-        font-size: 1.5rem;
+        font-size: 1.35rem;
     }
     .countdown-box-stacked .label-stacked-label {
         font-size: 0.55rem;
-        margin-top: 3px;
+        margin-top: 2px;
         letter-spacing: 0.5px;
     }
 }
@@ -1947,4 +1949,352 @@ canvas#petals-canvas {
 .appear {
     opacity: 1 !important;
     transform: none !important;
+}
+
+/* ==========================================================================
+   COMPREHENSIVE MOBILE RESPONSIVE OVERRIDES
+   ========================================================================== */
+
+/* ---- Envelope Splash (Mobile) ---- */
+@media (max-width: 480px) {
+    .envelope-wrapper {
+        width: 300px;
+        height: 225px;
+    }
+    .top-flap {
+        border-left-width: 150px;
+        border-right-width: 150px;
+        border-top-width: 112px;
+    }
+    .pocket {
+        border-left-width: 150px;
+        border-right-width: 150px;
+        border-bottom-width: 112px;
+    }
+    .letter {
+        width: 280px;
+        height: 200px;
+        padding: 15px;
+    }
+    .splash-couple-name {
+        font-size: 2rem;
+    }
+    .splash-heading {
+        font-size: 0.75rem;
+        letter-spacing: 2px;
+    }
+    .splash-date {
+        font-size: 0.7rem;
+        letter-spacing: 2px;
+    }
+    .letter-initial {
+        font-size: 1.5rem;
+    }
+    .ampersand {
+        font-size: 1.4rem;
+    }
+    .wax-seal-btn {
+        width: 65px;
+        height: 65px;
+    }
+    .seal-inner i {
+        font-size: 1.1rem;
+    }
+    .seal-inner span {
+        font-size: 0.6rem;
+    }
+    .tap-hint {
+        font-size: 0.75rem;
+    }
+}
+
+/* ---- Hero Section (Mobile) ---- */
+@media (max-width: 480px) {
+    .hero-section {
+        padding: 100px 15px 60px 15px;
+        min-height: auto;
+    }
+    .hero-content-transparent {
+        padding: 10px 5px;
+    }
+    .shree {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+    }
+    .hosting-text-new {
+        font-size: 0.9rem;
+        max-width: 220px;
+        margin: 15px auto 25px auto;
+        line-height: 1.7;
+        letter-spacing: 0.3px;
+    }
+    .bride-name-stacked, .groom-name-stacked {
+        font-size: 3.2rem;
+    }
+    .parentage-text-stacked {
+        font-size: 0.85rem;
+        margin: 2px 0 5px 0;
+    }
+    .weds-cursive-stacked {
+        font-size: 2.4rem;
+    }
+    .hero-corner-decor {
+        width: 110px;
+    }
+    .decor-left {
+        left: -20px;
+    }
+    .decor-right {
+        right: -20px;
+    }
+    .hero-diya-decor {
+        width: 55px;
+        bottom: 1%;
+    }
+    .diya-left {
+        left: -5px;
+    }
+    .diya-right {
+        right: -5px;
+    }
+}
+
+/* ---- Scratch Card + Countdown (Mobile) ---- */
+@media (max-width: 480px) {
+    .scratch-card-wrapper {
+        max-width: 92%;
+        height: 140px;
+        margin: 15px auto;
+    }
+    .save-date-tag {
+        font-size: 0.7rem;
+        letter-spacing: 2px;
+    }
+    .wedding-datetime-new-cursive {
+        font-size: 1.8rem;
+    }
+    .countdown-container-stacked {
+        margin-top: 15px;
+    }
+    .countdown-title-new {
+        font-size: 1rem;
+        margin-bottom: 10px;
+    }
+    .countdown-subtitle-new {
+        font-size: 0.65rem;
+        letter-spacing: 1.5px;
+        margin-bottom: 8px;
+    }
+    .countdown-grid-stacked {
+        gap: 6px;
+    }
+    .countdown-box-stacked {
+        width: 60px;
+        height: 60px;
+        padding: 4px;
+        border-radius: 10px;
+    }
+    .countdown-box-stacked .number-stacked-value {
+        font-size: 1.2rem;
+    }
+    .countdown-box-stacked .label-stacked-label {
+        font-size: 0.5rem;
+        margin-top: 2px;
+        letter-spacing: 0.3px;
+    }
+}
+
+/* ---- Couple Section (Mobile) ---- */
+@media (max-width: 480px) {
+    .couple-section .section-padding {
+        padding: 40px 10px;
+    }
+    h2.section-title {
+        font-size: 1.6rem;
+        margin-bottom: 6px;
+    }
+    .section-subtitle-divider {
+        width: 100px;
+        margin-bottom: 25px;
+    }
+    .couple-grid {
+        gap: 25px;
+    }
+    .couple-card {
+        max-width: 100%;
+    }
+    .card-inner {
+        padding: 25px 15px;
+    }
+    .caricature-wrapper {
+        width: 170px;
+        height: 170px;
+        margin-bottom: 18px;
+    }
+    .couple-info .person-name {
+        font-size: 2.4rem;
+    }
+    .person-role {
+        font-size: 0.7rem;
+        letter-spacing: 1.5px;
+        margin-bottom: 10px;
+    }
+    .person-description {
+        font-size: 0.85rem;
+        line-height: 1.6;
+    }
+    .couple-main-caricature {
+        margin-top: 30px;
+        padding: 6px;
+    }
+}
+
+/* ---- Timeline / Event Cards (Mobile) ---- */
+@media (max-width: 480px) {
+    .functions-grid {
+        padding: 25px 10px;
+        gap: 20px;
+    }
+    .function-card-caricature {
+        height: 400px !important;
+    }
+    .function-caricature-img {
+        max-height: 400px !important;
+    }
+    .function-card-details {
+        padding: 20px 15px;
+    }
+    .function-badge {
+        font-size: 0.9rem;
+        padding: 6px 16px;
+        margin-bottom: 10px;
+    }
+    .function-title {
+        font-size: 2rem;
+    }
+    .function-tagline {
+        font-size: 0.8rem;
+        margin-bottom: 14px;
+    }
+    .info-label {
+        font-size: 0.6rem;
+    }
+    .info-value {
+        font-size: 0.82rem;
+    }
+    .function-description {
+        font-size: 0.75rem;
+        line-height: 1.5;
+    }
+}
+
+/* ---- Venue Section (Mobile) ---- */
+@media (max-width: 480px) {
+    .venue-wrapper {
+        gap: 20px;
+    }
+    .venue-info {
+        padding: 25px 15px;
+    }
+    .venue-icon {
+        font-size: 2.2rem;
+        margin-bottom: 15px;
+    }
+    .venue-info h3 {
+        font-size: 1.4rem;
+        margin-bottom: 8px;
+    }
+    .venue-address {
+        font-size: 0.95rem;
+        margin-bottom: 10px;
+    }
+    .venue-note {
+        font-size: 0.85rem;
+        margin-bottom: 20px;
+    }
+    .navigate-btn {
+        padding: 12px 22px;
+        font-size: 0.85rem;
+    }
+    .map-container {
+        padding: 5px;
+    }
+    .map-container iframe {
+        height: 250px !important;
+    }
+}
+
+/* ---- Footer (Mobile) ---- */
+@media (max-width: 480px) {
+    .main-footer {
+        padding: 40px 15px;
+    }
+    .wedding-footer-tag {
+        font-size: 1rem;
+        letter-spacing: 2px;
+        margin-bottom: 15px;
+    }
+    .footer-couple-photo {
+        max-width: 250px;
+        margin-bottom: 20px;
+    }
+    .main-footer .copyright {
+        font-size: 0.8rem;
+    }
+}
+
+/* ---- Audio Control (Mobile) ---- */
+@media (max-width: 480px) {
+    .audio-control {
+        bottom: 15px;
+        right: 15px;
+    }
+    .music-disc {
+        width: 45px;
+        height: 45px;
+        font-size: 1rem;
+    }
+}
+
+/* ---- Fix for very small screens (320px) ---- */
+@media (max-width: 360px) {
+    .bride-name-stacked, .groom-name-stacked {
+        font-size: 2.8rem;
+    }
+    .hosting-text-new {
+        font-size: 0.82rem;
+        max-width: 200px;
+    }
+    .hero-corner-decor {
+        width: 90px;
+    }
+    .hero-diya-decor {
+        width: 45px;
+    }
+    .countdown-box-stacked {
+        width: 55px;
+        height: 55px;
+    }
+    .countdown-box-stacked .number-stacked-value {
+        font-size: 1.1rem;
+    }
+    .scratch-card-wrapper {
+        height: 130px;
+    }
+    .wedding-datetime-new-cursive {
+        font-size: 1.6rem;
+    }
+    .function-card-caricature {
+        height: 320px !important;
+    }
+    .function-caricature-img {
+        max-height: 320px !important;
+    }
+    .couple-info .person-name {
+        font-size: 2rem;
+    }
+    .caricature-wrapper {
+        width: 150px;
+        height: 150px;
+    }
 }

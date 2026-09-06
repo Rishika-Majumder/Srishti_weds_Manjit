@@ -560,7 +560,7 @@ export default function App() {
                             </div>
                             
                             <h1 className="groom-name-stacked">Manjit</h1>
-                            <p className="parentage-text-stacked">S/o Mrs. Gopali Bhowal<br />& Mr. Manash Bhowal</p>
+                            <p className="parentage-text-stacked">S/o Mrs. Golapi Bhowal<br />& Mr. Manash Bhowal</p>
                         </div>
 
                         {/* Interactive Scratch Card Section (Reveals only the date card!) */}
@@ -631,7 +631,7 @@ export default function App() {
                                     <h3 className="person-name">Srishti</h3>
                                     <span className="person-role">The Gorgeous Bengali Bride</span>
                                     <p className="person-description">
-                                        A graceful soul with a heart full of warmth, laughter, and love. With her radiant smile and gentle spirit, Shrishti brings joy wherever she goes. She dreams of a life filled with love, togetherness, and countless little moments that become beautiful memories. Today, she begins her most cherished journey, hand in hand with the one who makes her heart happiest.
+                                        A graceful soul with a heart full of warmth, laughter, and love. With her radiant smile and gentle spirit, Srishti brings joy wherever she goes. She dreams of a life filled with love, togetherness, and countless little moments that become beautiful memories. Today, she begins her most cherished journey, hand in hand with the one who makes her heart happiest.
                                     </p>
                                 </div>
                             </div>
@@ -888,7 +888,7 @@ export default function App() {
                 <footer className="main-footer">
                     <p className="wedding-footer-tag">#SrishtiWedsManjit</p>
                     <div className="footer-couple-photo">
-                        <img src="/assets/footer-couple.jpg" alt="Srishti and Manjit" className="footer-couple-img" />
+                        <img src="/assets/footer-couple.jpeg" alt="Srishti and Manjit" className="footer-couple-img" />
                     </div>
                     <p className="copyright">Designed with love for Didi Bhai and Jiju.</p>
                     <p className="contact-info">

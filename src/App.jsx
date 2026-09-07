@@ -629,7 +629,7 @@ export default function App() {
                                 </div>
                                 <div className="couple-info">
                                     <h3 className="person-name">Srishti</h3>
-                                    <span className="person-role">The Gorgeous Bengali Bride</span>
+                                    <span className="person-role">The Gorgeous Bride</span>
                                     <p className="person-description">
                                         A graceful soul with a heart full of warmth, laughter, and love. With her radiant smile and gentle spirit, Srishti brings joy wherever she goes. She dreams of a life filled with love, togetherness, and countless little moments that become beautiful memories. Today, she begins her most cherished journey, hand in hand with the one who makes her heart happiest.
                                     </p>
@@ -648,7 +648,7 @@ export default function App() {
                                 </div>
                                 <div className="couple-info">
                                     <h3 className="person-name">Manjit</h3>
-                                    <span className="person-role">The Handsome Bengali Groom</span>
+                                    <span className="person-role">The Handsome Groom</span>
                                     <p className="person-description">
                                         A kind-hearted soul with a warm smile and a spirit full of love and adventure. He believes in finding happiness in the little things and cherishing the people who make life meaningful. With a heart ready for a lifetime of laughter, companionship, and love, he steps into this beautiful new chapter with his perfect partner by his side.
                                     </p>
@@ -676,7 +676,7 @@ export default function App() {
                                     <img src="/assets/aiburobhat.png" alt="Aiburobhat - Bride" className="function-caricature-img" />
                                 </div>
                                 <div className="function-card-details">
-                                    <span className="function-badge badge-aiburobhat">আইবুরোভাট</span>
+                                    <span className="function-badge badge-aiburobhat">আইবুড়োভাত</span>
                                     <h3 className="function-title function-title-aiburobhat">Aiburobhat</h3>
                                     <p className="function-tagline">The Traditional Pre-Wedding Feast</p>
                                     <div className="function-info-list">
@@ -694,7 +694,7 @@ export default function App() {
                                         </div>
                                     </div>
                                     <p className="function-description">
-                                        Join us as we celebrate this beloved Bengali tradition, blessing our bride-to-be before her new journey begins. An afternoon of blessings, laughter, and a feast of flavors awaits.
+                                        Join us as we celebrate this beloved tradition, blessing our bride-to-be before her new journey begins. An afternoon of blessings, laughter, and a feast of flavors awaits.
                                     </p>
                                 </div>
                             </div>
@@ -756,7 +756,7 @@ export default function App() {
                                         </div>
                                     </div>
                                     <p className="function-description">
-                                        Join us for the auspicious Gaye Holud ceremony, where family and friends come together to bless the bride with love, happiness, and prosperity. A morning filled with tradition, laughter, and golden memories awaits.
+                                        Join us for the auspicious Gaye Holud ceremony, where family and friends come together to bless the bride and groom with love, happiness, and prosperity. A morning filled with tradition, laughter, and golden memories awaits.
                                     </p>
                                 </div>
                             </div>
@@ -886,7 +886,7 @@ export default function App() {
 
                 {/* Footer Section */}
                 <footer className="main-footer">
-                    <p className="wedding-footer-tag">#SrishtiWedsManjit</p>
+                    <p className="wedding-footer-tag"><span className="tag-c2">#</span><span className="tag-c1">Srishti-</span><span className="tag-c2">Ne</span><span className="tag-c1">-Man-</span><span className="tag-c2">Jit</span><span className="tag-c1">-Li</span></p>
                     <div className="footer-couple-photo">
                         <img src="/assets/footer-couple.jpeg" alt="Srishti and Manjit" className="footer-couple-img" />
                     </div>
@@ -894,7 +894,8 @@ export default function App() {
                     <p className="contact-info">
                         For inquiries, please contact: <br />
                         Rupam Sur: +91 80084 44401 <br />
-                        Sudeshna Sur: +91 80084 44402
+                        Sudeshna Sur: +91 80084 44402 <br />
+                        Srishti Sur: +91 79890 58514
                     </p>
                 </footer>
             </div>

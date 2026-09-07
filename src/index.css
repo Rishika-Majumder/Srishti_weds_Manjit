@@ -1891,6 +1891,14 @@ canvas#petals-canvas {
     text-transform: uppercase;
 }
 
+.tag-c1 {
+    color: var(--gold-light);
+}
+
+.tag-c2 {
+    color: var(--ivory);
+}
+
 .footer-couple-photo {
     margin: 0 auto 30px auto;
     max-width: 320px;

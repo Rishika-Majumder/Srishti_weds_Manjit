@@ -748,7 +748,7 @@ export default function App() {
                                         </div>
                                         <div className="info-item">
                                             <span className="info-label">TIME</span>
-                                            <span className="info-value">09:00 AM Onwards</span>
+                                            <span className="info-value">11:30 AM Onwards</span>
                                         </div>
                                         <div className="info-item">
                                             <span className="info-label">VENUE</span>

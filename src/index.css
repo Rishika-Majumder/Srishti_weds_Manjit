@@ -1471,6 +1471,7 @@ canvas#petals-canvas {
     height: 100%;
     object-fit: cover;
     max-height: 100%;
+    object-position: top center;
 }
 
 .function-title-aiburobhat{
@@ -1521,6 +1522,7 @@ canvas#petals-canvas {
     height: 100%;
     object-fit: cover;
     max-height: 100%;
+    object-position: top center;
 }
 
 .function-title-gaye-holud {
@@ -1541,6 +1543,7 @@ canvas#petals-canvas {
     height: 100%;
     object-fit: cover;
     max-height: 100%;
+    object-position: top center;
 }
 
 .function-title-biye {
